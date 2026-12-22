@@ -1,0 +1,16 @@
+{
+  "name": "yaponiya",
+  "version": "1.0.0",
+  "description": "Моё первое приложение Япония",
+  "private": true,
+  "scripts": {
+    "build": "echo Build complete"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "@capacitor/android": "^7.4.3"
+  }
+}
